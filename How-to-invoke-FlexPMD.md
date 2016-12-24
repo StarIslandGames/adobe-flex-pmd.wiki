@@ -1,9 +1,12 @@
-There are several ways to invoke FlexPMD on your project. If you have an automated build or use a continuous integration server, you may want to run FlexPMD with Ant or Maven. Alternatively, you may prefer to simply invoke FlexPMD from the command-line.
+There are several ways to invoke FlexPMD on your project. If you have an
+automated build or use a continuous integration server, you may want to run
+FlexPMD with Ant or Maven. Alternatively, you may prefer to simply invoke
+FlexPMD from the command-line.
 
 # From the command line
-Here is how to do so:
-Extract the archive found in the download section.
-You should have something like (the version number might change):
+Here is how to do so: Extract the archive found in the download section. You
+should have something like (the version number might change):
+
 ```
 $ ls -1
 LICENSE.txt
@@ -23,6 +26,7 @@ pmd-4.2.2.jar
 ```
 
 From this folder, type the following to see usage information:
+
 ```
 $ java -Xmx256m -jar flex-pmd-command-line-1.0.RC3.jar
 Aug 8, 2008 3:07:58 PM com.adobe.ac.pmd.commandline.FlexPMD main
@@ -31,17 +35,24 @@ Usage: java com.adobe.ac.pmd.commandline.FlexPMD
 (-o|outputDirectory) <outputDirectory> 
 (-r|--ruleSet) <ruleSet>
 ```
-To actually start FlexPMD, specify your project information using the correct arguments, as shown below:
+
+To actually start FlexPMD, specify your project information using the correct
+arguments, as shown below:
+
 ```
 $ java -Xmx256m -jar flex-pmd-command-line-1.0.RC3.jar -s ./src/ -o . -r custom_ruleset.xml
 $ java -Xmx256m -jar flex-pmd-command-line-1.0.RC3.jar -s ./src/ -o .
 ```
 
-This should generate a pmd.xml file in the output directory you specified. This file (pmd.xml) contains the list of the found violations in the source directory. The file can then be pretty-printed by third party readers like, the Violations Hudson plugin, or the PMD Hudson plugin.
+This should generate a pmd.xml file in the output directory you specified. This
+file (pmd.xml) contains the list of the found violations in the source
+directory. The file can then be pretty-printed by third party readers like, the
+Violations Hudson plugin, or the PMD Hudson plugin.
 
 # From Ant
-Copy the libraries, which are inside the archive, inside a local folder (lib, by example)
-Update your build.xml like this one:
+Copy the libraries, which are inside the archive, inside a local folder (lib, by
+example) Update your build.xml like this one:
+
 ```
 <project name="Flex PMD example" default="flexPmdWithDefaultRuleset" basedir=".">
   <description>
@@ -73,7 +84,11 @@ Update your build.xml like this one:
   </target>
 </project>
 ```
-Run the Ant target (`ant flexPmdWithCustomRuleset`). This will produce a `pmd.xml` file in the output directory you specified. This file (`pmd.xml`) contains the list of the found violations in the source directory. The file can then be pretty-printed by third party readers like, the Violations Hudson plugin, or the PMD Hudson plugin.
+Run the Ant target (`ant flexPmdWithCustomRuleset`). This will produce a
+`pmd.xml` file in the output directory you specified. This file (`pmd.xml`)
+contains the list of the found violations in the source directory. The file can
+then be pretty-printed by third party readers like, the Violations Hudson
+plugin, or the PMD Hudson plugin.
 
 # From Maven
 Update your `pom.xml` by adding the following lines in the reporting section:
@@ -102,9 +117,14 @@ Update your `pom.xml` by adding the following lines in the reporting section:
 </reporting>
 ```
 
-When the Maven build is run, and the site is generated, a `pmd.xml` file is generated in the output directory you specified. This file (`pmd.xml`) contains the list of the found violations in the source directory. The file can then be pretty-printed by third party readers like, the Violations Hudson plugin, or the PMD Hudson plugin.
+When the Maven build is run, and the site is generated, a `pmd.xml` file is
+generated in the output directory you specified. This file (`pmd.xml`) contains
+the list of the found violations in the source directory. The file can then be
+pretty-printed by third party readers like, the Violations Hudson plugin, or the
+PMD Hudson plugin.
 
-You may want to run the flexPMD engine with your own project specific ruleset, to do so, add the following configuration section in your plugin definition :
+You may want to run the flexPMD engine with your own project specific ruleset,
+to do so, add the following configuration section in your plugin definition :
 
 ```
 <plugin>
@@ -119,8 +139,12 @@ You may want to run the flexPMD engine with your own project specific ruleset, t
 # From Mac OSX automator
 Once downloaded, you will need to start the Automator workflow.
 
-you will need to specify where the workflow is located in your file system, so that the FlexPMD engine is found correctly by the script, and also potentially, specify the FlexPMD version you are using
+you will need to specify where the workflow is located in your file system, so
+that the FlexPMD engine is found correctly by the script, and also potentially,
+specify the FlexPMD version you are using
 
-You will start the workflow, and you will be asked to choose a source folder, that FlexPMD will run against.
+You will start the workflow, and you will be asked to choose a source folder,
+that FlexPMD will run against.
 
-After running the FlexPMD engine, the workflow will start up a web page which will display the results.
+After running the FlexPMD engine, the workflow will start up a web page which
+will display the results.
