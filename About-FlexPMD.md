@@ -31,7 +31,7 @@ There are various kinds of rules:
 - Abstract Synthax Tree (AST) based: the rule will analyze the abstract syntax
   tree for an ActionScript class to detect possible violations. For example,
   detecting a deeply nested if-statement.
-* XPath based: the rule will serialize the AST into an XML stream and then use
+- XPath based: the rule will serialize the AST into an XML stream and then use
   an XPath expression to to detect possible violations.
 
 The flowchart below illustrates the FlexPMD audit process:
