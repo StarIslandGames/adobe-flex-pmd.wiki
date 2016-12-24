@@ -42,7 +42,7 @@ This should generate a pmd.xml file in the output directory you specified. This 
 # From Ant
 Copy the libraries, which are inside the archive, inside a local folder (lib, by example)
 Update your build.xml like this one:
-```
+```xml
 <project name="Flex PMD example" default="flexPmdWithDefaultRuleset" basedir=".">
   <description>
     Flex PMD example
@@ -77,7 +77,7 @@ Run the Ant target (`ant flexPmdWithCustomRuleset`). This will produce a `pmd.xm
 
 # From Maven
 Update your `pom.xml` by adding the following lines in the reporting section:
-```
+```xml
 <pluginRepositories>
   <pluginRepository>
     <id>flexpmd.opensource.adobe</id>
@@ -106,7 +106,7 @@ When the Maven build is run, and the site is generated, a `pmd.xml` file is gene
 
 You may want to run the flexPMD engine with your own project specific ruleset, to do so, add the following configuration section in your plugin definition :
 
-```
+```xml
 <plugin>
   <groupId>com.adobe.ac</groupId>
   <artifactId>flex-pmd-maven-plugin</artifactId>
