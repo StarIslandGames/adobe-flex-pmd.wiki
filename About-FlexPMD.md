@@ -9,10 +9,14 @@ FlexPMD is a tool that helps to improve code quality by auditing any AS3/Flex so
 A report is produced describing the violations of a given rule set. FlexPMD includes a rule set that is broad ranging and continually growing. It is also straightforward to create new rules and users are encouraged to do so.
 
 FlexPMD can currently be invoked from:
+
 - The command line
 - Maven
 - Ant
-- An Eclipse/Flex Builder plug-in is under consideration.
+- Eclipse
+- Automator on Mac OS X
+- TextMate on Mac OS X
+- FlashDevelop
 
 # How Does It Work?
 FlexPMD is delivered with a set of standard rules for Flex/AS development. Each source file that is processed is checked against every rule.
