@@ -1,5 +1,3 @@
-# About FlexPMD
-
 FlexPMD is a tool that helps to improve code quality by auditing any AS3/Flex source directory and detecting common bad practices, such as:
 
 - Unused code (functions, variables, constants, etc.)
