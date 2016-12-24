@@ -31,6 +31,6 @@ Here is how FlexPMD is architected:
 # FlexPMD Tutorials
 
 Now that you have the overview of how FlexPMD detects bad practices in your code base, you are ready to learn how to use FlexPMD on your own projects. Here are a number of tutorials to guide you:
-- How to invoke FlexPMD
+- [How to invoke FlexPMD](How-to-invoke-FlexPMD)
 - How to interpret FlexPMD results
 - How to add your own rule
