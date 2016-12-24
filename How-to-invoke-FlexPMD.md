@@ -50,10 +50,16 @@ directory. The file can then be pretty-printed by third party readers like, the
 Violations Hudson plugin, or the PMD Hudson plugin.
 
 # From Ant
+<<<<<<< HEAD
 Copy the libraries, which are inside the archive, inside a local folder (lib, by
 example) Update your build.xml like this one:
 
 ```
+=======
+Copy the libraries, which are inside the archive, inside a local folder (lib, by example)
+Update your build.xml like this one:
+```xml
+>>>>>>> 4eb5a5dc3986927b7926d1a90fda163ca73d61d0
 <project name="Flex PMD example" default="flexPmdWithDefaultRuleset" basedir=".">
   <description>
     Flex PMD example
@@ -92,7 +98,7 @@ plugin, or the PMD Hudson plugin.
 
 # From Maven
 Update your `pom.xml` by adding the following lines in the reporting section:
-```
+```xml
 <pluginRepositories>
   <pluginRepository>
     <id>flexpmd.opensource.adobe</id>
@@ -126,7 +132,7 @@ PMD Hudson plugin.
 You may want to run the flexPMD engine with your own project specific ruleset,
 to do so, add the following configuration section in your plugin definition :
 
-```
+```xml
 <plugin>
   <groupId>com.adobe.ac</groupId>
   <artifactId>flex-pmd-maven-plugin</artifactId>
