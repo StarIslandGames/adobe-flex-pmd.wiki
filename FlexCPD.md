@@ -3,7 +3,7 @@ FlexCPD (Copy-Paste detector) is reusing the JavaCPD engine.
 This project consists in giving a stream of tokens to the CPD engine using the 
 FlexPMD lexer and let the CPD engine detects duplications in those streams.
 
-How to invoke it?
+# How to invoke it?
 
 At the moment FlexCPD can be invoked from:
 - The command-line
@@ -60,7 +60,18 @@ In Maven:
 </plugin>
 ```
 
-How to interpret the results In Hudson, there is a plugin called DRY which let's
-the user dive into the CPD results: Here is the global trend of the project on
-duplicate code: Here is the result for a single build, highlighting the numbers
+# How to interpret the results 
+
+In Hudson, there is a plugin called DRY which let's the user dive into the CPD results: 
+
+Here is the global trend of the project on duplicate code:
+
+[https://sourceforge.net/wiki/download/attachments/39780675/dry3.jpg]
+
+Here is the result for a single build, highlighting the numbers
+
+[https://sourceforge.net/wiki/download/attachments/39780675/dry2.jpg]
+
 of fixed and added duplications: Here is the duplications on a single file:
+
+[https://sourceforge.net/wiki/download/attachments/39780675/dry4.jpg]
