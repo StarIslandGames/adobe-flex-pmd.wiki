@@ -1,7 +1,10 @@
-FlexCPD is reusing the JavaCPD engine. 
-This project consists in giving a stream of tokens to the CPD engine using the FlexPMD lexer and let the CPD engine detects duplications in those streams.
+FlexCPD (Copy-Paste detector) is reusing the JavaCPD engine. 
+
+This project consists in giving a stream of tokens to the CPD engine using the 
+FlexPMD lexer and let the CPD engine detects duplications in those streams.
 
 How to invoke it?
+
 At the moment FlexCPD can be invoked from:
 - The command-line
 - Ant
