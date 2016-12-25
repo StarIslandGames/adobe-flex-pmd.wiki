@@ -62,8 +62,9 @@ In Maven:
 
 # How to interpret the results 
 
-In Hudson, there is a plugin called DRY which let's the user dive into the CPD 
-results: 
+In Hudson, there is a plugin called
+[DRY](http://wiki.hudson-ci.org/display/HUDSON/DRY+Plugin) which let's the user
+dive into the CPD results:
 
 Here is the global trend of the project on duplicate code:
 
