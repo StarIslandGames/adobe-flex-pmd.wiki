@@ -62,16 +62,18 @@ In Maven:
 
 # How to interpret the results 
 
-In Hudson, there is a plugin called DRY which let's the user dive into the CPD results: 
+In Hudson, there is a plugin called DRY which let's the user dive into the CPD 
+results: 
 
 Here is the global trend of the project on duplicate code:
 
 [https://sourceforge.net/wiki/download/attachments/39780675/dry3.jpg]
 
-Here is the result for a single build, highlighting the numbers
+Here is the result for a single build, highlighting the numbers of fixed and
+added duplications:
 
 [https://sourceforge.net/wiki/download/attachments/39780675/dry2.jpg]
 
-of fixed and added duplications: Here is the duplications on a single file:
+Here is the duplications on a single file:
 
 [https://sourceforge.net/wiki/download/attachments/39780675/dry4.jpg]
